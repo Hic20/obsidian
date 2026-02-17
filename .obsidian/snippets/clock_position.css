@@ -1,0 +1,11 @@
+.markdown-preview .top-right-iframe {
+    position: relative;
+}
+
+.markdown-preview-view .top-right-iframe iframe {
+    position: absolute;
+    top: 450px;
+    right: 80px;
+    margin 0;
+    z-index: 1;
+}

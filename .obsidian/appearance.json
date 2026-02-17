@@ -1,0 +1,9 @@
+{
+  "cssTheme": "Material Gruvbox",
+  "interfaceFontFamily": "AppleGothic",
+  "theme": "obsidian",
+  "monospaceFontFamily": "FiraCode Nerd Font Mono",
+  "enabledCssSnippets": [
+    "clock_position"
+  ]
+}

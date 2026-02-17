@@ -1,0 +1,9 @@
+# Files/Folders to track
+!/Tasks/"Task Dashboard.canvas"
+!/.obsidian
+
+# Untracked Files
+/Dailies
+/Pictures
+/.obsidian/plugins/obsidian-banners
+/.obsidian/workspace.json

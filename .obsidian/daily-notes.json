@@ -1,0 +1,5 @@
+{
+  "format": "YYYY/MM-MMMM/DD-dddd",
+  "folder": "Dailies",
+  "template": "Templates/Daily Note"
+}

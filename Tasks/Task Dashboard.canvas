@@ -1,0 +1,132 @@
+{
+	"nodes":[
+		{
+			"id":"ec01440cf557cf7e",
+			"type":"text",
+			"text":"```tasks\nnot done\n(due before next week) OR (scheduled before next week)    \nsort by due  \nhide tags\nshort mode\n```",
+			"styleAttributes":{
+				"shape":null,
+				"border":null
+			},
+			"x":-640,
+			"y":-500,
+			"width":440,
+			"height":520,
+			"color":"#0bda54"
+		},
+		{"id":"072ed8e7f8975e12","type":"text","text":"```tasks\nnot done\ntag include #backburner\nhide tags\nsort by created\nshort mode\n```","x":-160,"y":-500,"width":440,"height":520,"color":"#09a5b9"},
+		{"id":"bec70c30ff7d5f68","type":"text","text":"```tasks\nnot done\nnot done  \ntag include #waiting  \nhide tags  \nshort mode\n```","x":320,"y":-500,"width":440,"height":520,"color":"#d5b901"},
+		{"id":"8e743f67ece1c58b","type":"text","text":"```tasks\nnot done\nnot done  \ntag include #discuss  \nhide tags  \nshort mode\n```","x":800,"y":-500,"width":440,"height":520,"color":"2"},
+		{"id":"7e298ce980c2f887","type":"text","text":"```tasks\nnot done\nnot done  \ntag include #clarify  \nhide tags  \nshort mode\n```","x":1280,"y":-500,"width":440,"height":520,"color":"1"},
+		{"id":"1aac1e2074e2c668","type":"text","text":"```tasks\nnot done  \n(has due date) OR (has scheduled date)  \n((due after this week) AND (due in or before next 4 weeks)) OR ((scheduled after this week) AND (scheduled in or before next 4 weeks))    \nsort by due  \nshort mode\n```","x":-640,"y":140,"width":440,"height":520,"color":"#2114e1"},
+		{"id":"978e14bcd5e8a85a","type":"text","text":"```tasks\nnot done  \n(has due date) OR (has scheduled date)   \nhide tags  \nlimit 10  \nshort mode\n```","x":-160,"y":140,"width":440,"height":520,"color":"#8d07d5"},
+		{"id":"9d461d86cc705a84","type":"text","text":"```tasks\nnot done  \nno due date  \nno scheduled date  \ntag include #later  \nhide tags  \nlimit 8  \nshort mode\n```","x":320,"y":140,"width":440,"height":520,"color":"6"},
+		{"id":"e2e2e2c6d187be11","type":"text","text":"```tasks\nnot done  \n(no due date) AND (no scheduled date)    \nhide tags  \nsort by due  \nlimit 8  \nshort mode\n```","x":800,"y":140,"width":440,"height":520,"color":"#ffffff"},
+		{"id":"7d9f70e3124bf5f0","type":"text","text":"```tasks\nnot done  \nno due date  \nno scheduled date  \nno tag  \nlimit 8  \nshort mode\n```","x":1280,"y":140,"width":440,"height":520},
+		{
+			"id":"e2d38cdf59a4b37a",
+			"type":"text",
+			"text":"# Ready",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":-550,
+			"y":-560,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"62b9d253baea387b",
+			"type":"text",
+			"text":"# Back Burner",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":-70,
+			"y":-560,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"c3ebb1e5744343a3",
+			"type":"text",
+			"text":"# Waiting",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":410,
+			"y":-560,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"d54d758b10f7b59f",
+			"type":"text",
+			"text":"# To Discuss",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":890,
+			"y":-560,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"62bedb4a8fe48de0",
+			"type":"text",
+			"text":"# Clarify",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":1370,
+			"y":-560,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"f82a96ae8f79ab40",
+			"type":"text",
+			"text":"# This Month",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":-550,
+			"y":80,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"96726d5f9c2e920c",
+			"type":"text",
+			"text":"# Scheduled",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":-70,
+			"y":80,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"ffbeb0e45a2308c1",
+			"type":"text",
+			"text":"# Later/Someday",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":410,
+			"y":80,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"99c9517a2274c2ff",
+			"type":"text",
+			"text":"# Unscheduled",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":890,
+			"y":80,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"54a34de95408b13d",
+			"type":"text",
+			"text":"# Inbox",
+			"styleAttributes":{"textAlign":"center","border":"invisible"},
+			"x":1370,
+			"y":80,
+			"width":260,
+			"height":60
+		}
+	],
+	"edges":[],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
