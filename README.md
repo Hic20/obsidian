@@ -18,10 +18,10 @@ You have following options to sort the tasks:
 -  Ready: Due or scheduled before next week
 - Backburner: Includes the tag `#backburner`
 - Waiting: Includes the tag `#waiting`
-- To Discuss: Includes the tag `#discuss``
+- To Discuss: Includes the tag `#discuss`
 - Clarify: Includes the tag `#clarify`
 - This Month: Needs a due/scheduled date in a timeframe of 4 weeks
 - Scheduled: Needs a due/scheduled date
-- Later/Someday: No due/scheduled date and tag `#later``
+- Later/Someday: No due/scheduled date and tag `#later`
 - Unscheduled: No due and scheduled date
 - Inbox: No due date or scheduled date
